@@ -3,112 +3,110 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Omar Sheik Mustafa's research and projects in indoor 3D reconstruction, spatial intelligence, and machine learning.">
   <title>Omar Sheik Mustafa</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
   <div class="container">
-    <!-- Sidebar -->
     <aside class="sidebar">
-        <img src="images/hero.jpg" alt="Profile picture" class="profile-img">
-        <h1 class="name">Omar Mustafa</h1>
-        <nav class="links">
-            <a href="mailto:omarsheikmustafa@gmail.com"><i class="fas fa-envelope"></i> Email</a>
-            <a href="https://x.com/omar_sheikm?s=21&t=WV_2fW_Zp-J0LnPg_ddOFw"><i class="fa-brands fa-x-twitter"></i> Twitter</a>
-            <a href="https://www.linkedin.com/in/omar-sheik-mustafa-7bb816259"><i class="fab fa-linkedin"></i> LinkedIn</a>
-            <a href="https://github.com/omar-ntu"><i class="fab fa-github"></i> Github</a>
-            <!-- <a href="#"><i class="fas fa-graduation-cap"></i> Google Scholar</a> -->
-        </nav>
+      <img src="images/hero.jpg" alt="" class="profile-img" width="200" height="250">
+      <h1 class="name">Omar Mustafa</h1>
+      <nav class="links" aria-label="Contact and profiles">
+        <a href="mailto:omarsheikmustafa@gmail.com"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
+        <a href="https://x.com/omar_sheikm"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i> Twitter</a>
+        <a href="https://www.linkedin.com/in/omar-sheik-mustafa-7bb816259"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+        <a href="https://github.com/omar-ntu"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+      </nav>
     </aside>
 
-    <!-- Main Content -->
     <main class="content">
-      <section>
-          <h2>
-              Omar Mustafa - Aspiring ML Researcher
-          </h2>
-          <p>
-              Welcome to my website!
-          </p>
-      </section>
       <section class="about">
         <h2>About Me</h2>
         <p>
-          Hi! I'm <b>Omar</b>. <br>
-          I'm a Masters student at Nanyang Technological University, Singapore.
-          I'm an aspiring AI Researcher with a 
-          deep love for machine learning and a fascination with understanding how 
-          these algorithms work. To me, machine learning is a form of art; capturing 
-          the ways we think and perceive the world and putting them into mathematical 
-          representations is truly inspiring.
+          I'm pursuing an MSc in Signal Processing and Machine Learning at Nanyang Technological University
+          (NTU), Singapore. My master's research explores how depth measurements and surface geometry can
+          improve indoor 3D reconstruction with Gaussian splatting.
         </p>
       </section>
 
-      <section class="education">
-        <h3>Education</h3>
-        <dl>
-          <dt><b>Nanyang Technological University</b></dt>
-            <dd>MSc Signal Processing and Machine Learning (2026)</dd>
-            <dd>BEng (Hons), Electrical and Electronic Engineering (2021 - 2025)</dd>
-          <dt><b>Innova Junior College</b></dt>
-            <dd>Singapore-Cambridge GCE A-Levels (2017 - 2018)</dd>
-        </dl>
-      </section>
-
       <section class="research">
-        <h3>Research Interests</h3>
-        <ul>
-          <li>3D Spatial Intelligence (Spatio-Temporal Reasoning/Awareness)</li>
-          <li>Image/Video Generation</li>
-          <li>Probabilistic Machine Learning</li>
+        <h2>Research Interests</h2>
+        <ul class="interests">
+          <li>3D reconstruction and spatial reasoning</li>
+          <li>Image and video generation</li>
+          <li>Multimodal learning</li>
+          <li>Probabilistic machine learning</li>
         </ul>
       </section>
 
+      <section class="projects">
+        <h2>Selected Projects</h2>
+        <ul class="entries">
+          <li>
+            <h3><a href="https://github.com/omar-ntu/indoor_room_mapping">Indoor Room Mapping</a></h3>
+            <p>Builds 3D maps of indoor spaces by combining colour and depth measurements. The project uses 3D Gaussian splatting to render rooms from new viewpoints.</p>
+          </li>
+          <li>
+            <h3><a href="https://github.com/omar-ntu/Personal-Projects/tree/main/VideoVAE">Video Compression with Variational Autoencoders</a></h3>
+            <p>Compares PyTorch models that compress videos one frame at a time or as a whole clip, measuring how well each preserves appearance and motion.</p>
+          </li>
+          <li>
+            <h3><a href="https://github.com/omar-ntu/PointCloudCompletion">3D Point Cloud Completion</a></h3>
+            <p>Uses conditional latent diffusion to infer missing geometry in partial point clouds and compares it with autoencoder baselines on synthetic shapes.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="experience">
+        <h2>Experience</h2>
+        <ul class="entries">
+          <li>
+            <h3>Vision AI R&amp;D Intern</h3>
+            <p>HTX (Home Team Science &amp; Technology Agency)</p>
+            <p class="dates"><time datetime="2026-11">November 2026</time> – Present</p>
+          </li>
+          <li>
+            <h3>AI Engineer Intern</h3>
+            <p>Evooq</p>
+            <p class="dates"><time datetime="2024-01">January 2024</time> – <time datetime="2024-04">April 2024</time></p>
+          </li>
+          <li>
+            <h3>AI Deep Learning Software Developer Intern</h3>
+            <p>Panasonic R&amp;D Centre Singapore</p>
+            <p class="dates"><time datetime="2023-05">May 2023</time> – <time datetime="2023-12">December 2023</time></p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="education">
+        <h2>Education</h2>
+        <dl>
+          <dt>Nanyang Technological University</dt>
+          <dd>MSc in Signal Processing and Machine Learning (expected December 2026)</dd>
+          <dd>BEng (Hons) in Electrical and Electronic Engineering (2021–2025)</dd>
+          <dt>Innova Junior College</dt>
+          <dd>Singapore-Cambridge GCE A-Levels (2017–2018)</dd>
+        </dl>
+      </section>
+
       <section class="news">
-        <h3>News and Updates</h3>
-        <ul>
-          <li>
-            <b>January 2026:</b> 
-            Enrolled into Master of Science in Signal Processing and Machine Learning at NTU.
-          </li>
-          <li><b>June 2025:</b> 
-            Graduated From NTU with BEng (Hons) in Electrical and Electronic Engineering.
-          </li>
-          <li>
-            <b>June 2025:</b> 
-            Paper "Visualization for AI-driven Admissions Process" submitted to IEEE VIS 2025.
-          </li>
-          <li>
-            <b>May 2025:</b>
-            Undergraduate Final-Year Project Report "Aptitude-Based Admissions (ABA) - Part 2: 
-            Recommendation System" submitted, supervised by Dr. S. Supraja.
-          </li>
-          <li>
-            <b>May 2024:</b>
-            "GoodCause" website published: https://ntu-eee-dip-e028.web.app/
-          </li>
-          <li>
-            <b>May 2023:</b>
-            Finished my Undergraduate Research Opportunity Programme (UROP) project, 
-            "Dummy Data Generation and Data Augmentation using Machine Learning", supervised by Prof. Hu Guoqiang.
-          </li>
+        <h2>News and Updates</h2>
+        <ul class="updates">
+          <li><time datetime="2026-01">January 2026</time> · Started my MSc at NTU.</li>
+          <li><time datetime="2025-06">June 2025</time> · Graduated from NTU with a BEng (Hons) in Electrical and Electronic Engineering.</li>
+          <li><time datetime="2025-06">June 2025</time> · Co-authored “Visualization for AI-driven Admissions Process,” submitted to IEEE VIS 2025.</li>
+          <li><time datetime="2025-05">May 2025</time> · Submitted my final-year project, “Aptitude-Based Admissions (ABA) – Part 2: Recommendation System,” supervised by Dr. S. Supraja.</li>
+          <li><time datetime="2024-05">May 2024</time> · Published the <a href="https://ntu-eee-dip-e028.web.app/">GoodCause website</a>.</li>
+          <li><time datetime="2023-05">May 2023</time> · Completed my Undergraduate Research Opportunity Programme project on synthetic data generation and data augmentation, supervised by Prof. Hu Guoqiang.</li>
         </ul>
       </section>
     </main>
   </div>
 
   <footer>
-    <div class="footer-links">
-      <a href="mailto:omarsheikmustafa@gmail.com"><i class="fas fa-envelope"></i></a>
-      <a href="https://x.com/omar_sheikm?s=21&t=WV_2fW_Zp-J0LnPg_ddOFw"><i class="fa-brands fa-x-twitter"></i></a>
-      <a href="https://www.linkedin.com/in/omar-sheik-mustafa-7bb816259"><i class="fab fa-linkedin"></i></a>
-      <a href="https://github.com/omar-ntu"><i class="fab fa-github"></i></a>
-    </div>
-    <p>© 2025 Omar Mustafa.</p>
+    <p>© 2026 Omar Mustafa.</p>
   </footer>
 </body>
 </html>
-
-
-

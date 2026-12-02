@@ -1,196 +1,177 @@
-/* Global Reset */
 * {
-  margin: 0;
-  padding: 0;
   box-sizing: border-box;
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
   background-color: #101010;
   color: #ddd;
+  font-family: Arial, Helvetica, sans-serif;
   line-height: 1.6;
 }
 
-html, body {
-  min-height: 100%;
-  margin: 0;
-  display: flex;
-  flex-direction: column;
+a {
+  color: #f4d03f;
+  text-underline-offset: 0.2em;
 }
 
-/* Layout */
+a:hover {
+  color: #ffe686;
+}
+
+a:focus-visible {
+  outline: 2px solid #f4d03f;
+  outline-offset: 4px;
+}
+
 .container {
   display: grid;
-  grid-template-columns: 250px 1fr 300px;
-  gap: 30px;
-  max-width: 1200px;
+  grid-template-columns: 220px minmax(0, 1fr);
+  gap: 36px;
+  width: 100%;
+  max-width: 1040px;
   margin: 0 auto;
-  padding: 40px 20px;
+  padding: 40px 32px;
   background-color: #1d1f20;
 }
 
-main.content {
-  flex: 1;
-}
-
-/* Sidebar */
 .sidebar {
+  padding-right: 24px;
+  border-right: 1px solid #3a3c3e;
   text-align: center;
-  border-right: 2px solid black;
-}
-
-.name {
-  font-size: 1.5rem;
-  margin-bottom: 20px;
 }
 
 .profile-img {
-  width: 200px;
-  height: 250px;
+  display: block;
+  width: min(100%, 180px);
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  margin: 0 auto 16px;
+  border: 2px solid #101010;
   border-radius: 50%;
-  margin-bottom: 20px;
-  border: #000 2px solid;
+}
+
+.name {
+  margin: 0 0 12px;
+  color: #fff;
+  font-size: 1.5rem;
 }
 
 .links {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  align-items: center;
+  gap: 4px 16px;
 }
 
 .links a {
+  padding: 4px 0;
   color: #ddd;
   text-decoration: none;
-  font-size: 0.95rem;
-  transition: color 0.2s;
 }
 
 .links a:hover {
   color: #f4d03f;
+  text-decoration: underline;
 }
 
 .links i {
-  margin-right: 8px;
+  margin-right: 4px;
 }
 
-/* Main Content */
-.content {
-  margin-left: 5%;
-  margin-right: -25%;
-  /* background-color: green; */
+.content section + section {
+  margin-top: 28px;
 }
 
-.content h2, .content h3 {
+.content h2 {
+  margin: 0 0 10px;
   color: #fff;
-  margin-bottom: 12px;
+  font-size: 1.35rem;
 }
 
-.content section {
-  margin-bottom: 30px;
+.content h3 {
+  margin: 0 0 2px;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.content p,
+.content ul,
+.content dl,
+.content dd {
+  margin: 0;
 }
 
 .content ul {
-  list-style-type: none;
-  padding-left: 0;
+  padding-left: 1.2em;
 }
 
-.content dl {
+.content .entries {
   display: grid;
-  gap: 4px 16px;
-}
-.content dd {
-  margin-left: 1.5em;
+  gap: 12px;
+  padding-left: 0;
+  list-style: none;
 }
 
-/* Footer */
+.entries li {
+  padding: 10px 14px;
+  border-left: 2px solid #55595c;
+  background-color: #242627;
+}
+
+.dates {
+  color: #c3c5c7;
+  font-size: 0.9rem;
+}
+
+.content dt,
+.updates time {
+  color: #fff;
+  font-weight: bold;
+}
+
+.content dd + dt,
+.updates li + li {
+  margin-top: 8px;
+}
+
 footer {
+  margin-top: auto;
+  padding: 20px;
   background-color: #000;
   color: #aaa;
   text-align: center;
-  padding: 20px;
   font-size: 0.85rem;
-  margin-top: auto; /* pushes footer to bottom */
 }
 
-footer a {
-  color: #f4d03f;
-  text-decoration: none;
+footer p {
+  margin: 0;
 }
 
-.footer-links a{
-  color: #ddd;
-  text-decoration: none;
-  font-size: 1.4rem;
-  transition: color 0.2s;
-  margin: 0 4px;
-}
-
-.footer-links a:hover {
-  color: #f4d03f;
-}
-
-/* Responsive Layout */
-@media (max-width: 1024px) {
+@media (max-width: 720px) {
   .container {
-    grid-template-columns: 200px 1fr; /* shrink sidebar */
-    gap: 20px;
-    padding: 20px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 24px 20px;
+  }
+
+  .sidebar {
+    padding: 0 0 20px;
+    border-right: 0;
+    border-bottom: 1px solid #3a3c3e;
   }
 
   .profile-img {
-    width: 150px;
-    height: auto;
+    width: 112px;
   }
 
-  .content {
-    margin: 0;
-  }
-}
-
-@media (max-width: 768px) {
-  .container {
-    grid-template-columns: 150px 1fr; /* sidebar stays left */
-    gap: 15px;
-    padding: 15px;
-  }
-
-  .profile-img {
-    width: 120px;
-    height: auto;
-  }
-
-  body {
-    font-size: 0.9rem;
-  }
-}
-
-@media (max-width: 480px) {
-  .container {
-    grid-template-columns: 120px 1fr; /* very slim sidebar */
-    gap: 10px;
-    padding: 10px;
-  }
-
-  .profile-img {
-    width: 90px;
-    height: auto;
-  }
-
-  .name {
-    font-size: 1rem;
-  }
-
-  .links a {
-    font-size: 0.8rem;
-  }
-
-  footer {
-    font-size: 0.7rem;
-    padding: 10px;
-  }
-
-  .footer-links a {
-    font-size: 1rem;
+  .links {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
   }
 }
